@@ -1,0 +1,38 @@
+{
+  "name": "@dogethertech/egypt-eta-ereceipt-hasher",
+  "version": "1.0.0",
+  "description": "Zero-dependency MIT-licensed Egypt ETA e-Receipt (Law 206/2020) canonical document serializer, SHA-256 UUID generator, and header validator for Offline-First POS & ERP.",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.mjs"
+    }
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "egypt-eta",
+    "e-receipt",
+    "e-invoicing",
+    "law-206",
+    "pos",
+    "offline-first",
+    "sha256",
+    "uuid",
+    "erp"
+  ],
+  "author": "DoGether Tech <contact@dogethertech.com> (https://dogethertech.com)",
+  "license": "MIT",
+  "homepage": "https://dogethertech.com/tools/eta-compliance-checker",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dogethertech-official/egypt-eta-ereceipt-hasher.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
