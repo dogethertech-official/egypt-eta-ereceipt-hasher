@@ -11,6 +11,12 @@ Built and maintained by **[DoGether Tech (دوجيذر تك)](https://dogetherte
 - **Pre-Queue Header Validation (`validateEtaReceiptHeader`)**: Verifies 9-digit Egyptian RIN (`^\d{9}$`), UTC ISO-8601 `dateTimeIssued`, 3-letter ISO-4217 `currency`, `branchCode`, `deviceSerialNumber`, and `documentType.receiptType` (`S` / `R` / `SR`).
 - **Zero runtime dependencies** with TypeScript declarations included (`src/index.d.ts`).
 
+## Installation
+
+```bash
+npm install @dogethertech/egypt-eta-ereceipt-hasher
+```
+
 ## Usage
 
 ```js
